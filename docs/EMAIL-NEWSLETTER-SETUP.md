@@ -1,0 +1,7 @@
+# Private email capture & PDF download
+
+No Brevo, SMTP, Cloudflare or Redis integration is required. PDF is generated entirely in the browser. The form offers voluntary email interest registration with separate consent and download without email. Only email, language, consent version/timestamp and unverified status are stored in the project's private Vercel Blob store in fra1. Never use public blob storage, public GitHub files or logs for these records.
+
+The API validates same-origin requests, content type, size, email, language and affirmative consent. It writes one HMAC-keyed record per address. The project firewall limits POST /api/leads; verify its active configuration. No assessment answers, dimensions, scores or identifying test selection are sent. There is no public read/list endpoint.
+
+Owner: use Vercel Storage > berlinagile-leads-private to review and export private leads. Set a weekly cleanup process and delete records older than 90 days unless separately valid consent applies; process withdrawal requests promptly. Email addresses are unverified interest, not confirmed newsletter subscriptions. Do not send marketing without verified consent and a compliant future opt-in process. Review data processing agreements, notice, sender identity and Hobby plan eligibility before commercial use.

@@ -1,112 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://www.berlinagile.de/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/index-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/index-de.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/index-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/roadmap.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/fahrplan-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/roadmap.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/roadmap.html" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/fahrplan-de.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/fahrplan-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/roadmap.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/roadmap.html" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/pricing.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/preise-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/pricing.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/pricing.html" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/preise-de.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/preise-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/pricing.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/pricing.html" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/materials.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/lernmaterial-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/materials.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/materials.html" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/lernmaterial-de.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/lernmaterial-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/materials.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/materials.html" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/lernen-de.html</loc>
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/about-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/about.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/about.html" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/about-de.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/about-de.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/about.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/about.html" />
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/impressum.html</loc>
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://www.berlinagile.de/datenschutz.html</loc>
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.berlinagile.de/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/assessments/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/assessments/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/research/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/research/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/about.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/about.html"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/about.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/about.html"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/about.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/about.html"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/about.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/about.html"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/impressum.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/datenschutz.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/assessments/agile-maturity-test/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/agile-maturity-test/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/agile-maturity-test/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/agile-maturity-test/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/assessments/agile-maturity-test/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/agile-maturity-test/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/agile-maturity-test/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/agile-maturity-test/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/assessments/psychological-safety-test/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/psychological-safety-test/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/psychological-safety-test/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/psychological-safety-test/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/assessments/psychological-safety-test/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/psychological-safety-test/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/psychological-safety-test/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/psychological-safety-test/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/assessments/scrum-team-assessment/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/scrum-team-assessment/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/scrum-team-assessment/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/scrum-team-assessment/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/assessments/scrum-team-assessment/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/scrum-team-assessment/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/scrum-team-assessment/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/scrum-team-assessment/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/assessments/psychosocial-safety-climate/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/psychosocial-safety-climate/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/psychosocial-safety-climate/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/psychosocial-safety-climate/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/assessments/psychosocial-safety-climate/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/psychosocial-safety-climate/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/psychosocial-safety-climate/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/psychosocial-safety-climate/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/assessments/team-collaboration-test/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/team-collaboration-test/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/team-collaboration-test/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/team-collaboration-test/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/assessments/team-collaboration-test/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/assessments/team-collaboration-test/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/assessments/team-collaboration-test/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/assessments/team-collaboration-test/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/research/agile-maturity/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/agile-maturity/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/agile-maturity/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/agile-maturity/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/research/agile-maturity/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/agile-maturity/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/agile-maturity/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/agile-maturity/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/research/psychological-safety/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/psychological-safety/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/psychological-safety/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/psychological-safety/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/research/psychological-safety/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/psychological-safety/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/psychological-safety/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/psychological-safety/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/research/scrum-team-effectiveness/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/scrum-team-effectiveness/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/scrum-team-effectiveness/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/scrum-team-effectiveness/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/research/scrum-team-effectiveness/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/scrum-team-effectiveness/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/scrum-team-effectiveness/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/scrum-team-effectiveness/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/research/psychosocial-safety-climate/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/psychosocial-safety-climate/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/psychosocial-safety-climate/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/psychosocial-safety-climate/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/research/psychosocial-safety-climate/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/psychosocial-safety-climate/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/psychosocial-safety-climate/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/psychosocial-safety-climate/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/research/team-collaboration/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/team-collaboration/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/team-collaboration/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/team-collaboration/"/><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.berlinagile.de/de/research/team-collaboration/</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.berlinagile.de/research/team-collaboration/"/><xhtml:link rel="alternate" hreflang="de" href="https://www.berlinagile.de/de/research/team-collaboration/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.berlinagile.de/research/team-collaboration/"/><lastmod>2026-12-01</lastmod></url>
 </urlset>

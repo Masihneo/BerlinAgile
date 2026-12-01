@@ -1,22 +1,16 @@
 {
-  "name": "Deutsch-Sprint by Berlinagile",
-  "short_name": "Deutsch-Sprint",
-  "description": "Deutsch-Coaching mit Zwei-Wochen-Sprints, klarer Zeitplanung und regelmäßigen Standortbestimmungen.",
-  "start_url": "./index.html",
+  "name": "BerlinAgile",
+  "short_name": "BerlinAgile",
+  "description": "Research-informed agile team assessments",
+  "start_url": "/",
   "display": "standalone",
-  "background_color": "#fffcf7",
-  "theme_color": "#142b36",
+  "background_color": "#090e1b",
+  "theme_color": "#090e1b",
   "icons": [
     {
-      "src": "assets/berlinagile-logo-256.png",
-      "sizes": "256x256",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "assets/berlinagile-icon-64.png",
-      "sizes": "64x64",
-      "type": "image/png",
+      "src": "/assets/agile-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
     }
   ]
