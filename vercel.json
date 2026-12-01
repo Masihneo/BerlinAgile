@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/research.html",
+      "destination": "/research/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
