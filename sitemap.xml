@@ -109,4 +109,28 @@
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
+  <url>
+    <loc>https://www.berlinagile.de/assessments/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.berlinagile.de/assessments/agile-maturity-test/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.berlinagile.de/assessments/psychological-safety-test/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.berlinagile.de/assessments/scrum-team-assessment/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.berlinagile.de/assessments/psychosocial-safety-climate/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.berlinagile.de/assessments/team-collaboration-test/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
 </urlset>
